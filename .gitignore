@@ -1,0 +1,24 @@
+
+# Security
+.env
+.env.*
+*.db
+*.sqlite3
+backend/.env
+backend/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

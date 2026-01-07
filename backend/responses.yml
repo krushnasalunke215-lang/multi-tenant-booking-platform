@@ -1,0 +1,133 @@
+greeting:
+  message: |
+    How can i help you ? I can assist with:
+    
+    • Checking class schedules
+    • Viewing membership prices
+    • Checking trainer availability
+    • Booking or cancelling a session
+  cta: "Please try asking for 'fees', 'schedule', or 'book a class'."
+
+fallback:
+  message: |
+    I apologize, but I did not understand that request.
+
+    I can assist with:
+    • Checking class schedules
+    • Viewing membership prices
+    • Checking trainer availability
+    • Booking or cancelling a session
+
+  cta: "Please try asking for 'fees', 'schedule', or 'book a class'."
+
+show_fees:
+  message: |
+    Here are our current membership options:
+
+    • Drop-in: $20 per session
+    • Monthly Membership: $100 per month (Unlimited access)
+
+  cta: "Would you like to book a session or view the schedule?"
+
+show_schedule:
+  message: |
+    Here is our daily class schedule:
+
+    • Morning: 9:00 AM
+    • Evening: 5:00 PM
+    • Night: 7:00 PM
+
+  cta: "Would you like to book a class for one of these times?"
+
+trainer_availability:
+  message: |
+    Our trainers have the following availability:
+    
+    • Alice (Yoga): Mornings
+    • Bob (HIIT & Strength): Evenings
+  cta: "Would you like to book with a specific trainer?"
+
+booking_start:
+  message: |
+    I can help you book a session. I will need to collect a few details from you.
+  cta: "Please enter your full name."
+
+booking_branch:
+  message: |
+    Which gym location would you prefer?
+  cta: "Please select 'Downtown Gym' or 'Uptown Fitness'."
+
+booking_trainer_gender:
+  message: |
+    Do you have a preference for the trainer?
+  cta: "Please reply with 'Male', 'Female', or 'No Preference'."
+
+booking_time:
+  message: |
+    What time would you like to book your session?
+  cta: "Please specify a time (e.g., 'Friday at 5pm')."
+
+booking_confirmation:
+  message: |
+    Please review your booking details:
+    
+    • Name: {name}
+    • Branch: {branch}
+    • Trainer Preference: {trainer_pref}
+    • Time: {run_time}
+  cta: "Reply 'Yes' to confirm or 'No' to cancel."
+
+booking_success:
+  message: |
+    Your booking has been successfully confirmed.
+
+  cta: "Is there anything else I can help you with?"
+
+booking_cancel:
+  message: |
+    I can modify or cancel an existing booking.
+  cta: "Please provide your Booking ID."
+
+booking_cancel_success:
+  message: |
+    Your booking has been successfully cancelled.
+  cta: "Would you like to schedule a new session?"
+
+error_generic:
+  message: |
+    An error occurred while processing your request.
+    Please try again shortly.
+  cta: "If the problem persists, please contact support."
+
+help_message:
+  message: |
+    Here is what I can do:
+    • Check Fees: Ask "what are the fees?"
+    • Check Schedule: Ask "show schedule"
+    • Book Class: Say "I want to book"
+  cta: "What would you like to do?"
+
+session_timeout:
+  message: |
+    Your session has timed out due to inactivity.
+  cta: "Please start over if you wish to continue."
+
+duplicate_error:
+  message: |
+    It looks like you already have a booking for that time.
+  cta: "Would you like to book a different time?"
+
+cancel_confirm_prompt:
+  message: |
+    Are you sure you want to cancel your booking?
+  cta: "Reply 'Yes' to confirm cancellation or 'No' to keep it."
+
+admin_summary:
+  message: |
+    Admin Summary retrieved successfully.
+  cta: ""
+
+cancel_flow:
+  message: |
+    To cancel a booking, please enter your details.
+  cta: "Provide your Name and Booking ID."

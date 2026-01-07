@@ -1,0 +1,115 @@
+intents:
+  - name: greeting
+    keywords:
+      - hi
+      - hello
+      - hey
+      - evening
+      - morning
+      - afternoon
+      - greetings
+      - how are you
+      - whats up
+      - yo
+    reply: "Hello! I am GymBot."
+
+  - name: show_fees
+    keywords:
+      - fee
+      - fees
+      - price
+      - prices
+      - cost
+      - costs
+      - how much
+      - rate
+      - rates
+      - membership
+      - subscription
+      - payment
+      - pay
+      - dollar
+      - money
+    reply: "Here are our fees..."
+
+  - name: trainer_availability
+    keywords:
+      - trainer
+      - trainers
+      - coach
+      - coaching
+      - instructor
+      - pt
+      - personal trainer
+      - train
+      - training
+      - alice
+      - bob
+    reply: "Here is trainer availability..."
+
+  - name: show_schedule
+    keywords:
+      - schedule
+      - class
+      - classes
+      - time
+      - times
+      - timing
+      - timings
+      - when
+      - calendar
+      - hour
+      - hours
+      - open
+      - availability
+      - today
+      - tomorrow
+    reply: "Here is our schedule..."
+
+  - name: cancel_flow
+    keywords:
+      - cancel
+      - cancellation
+      - stop
+      - quit
+      - exit
+      - abort
+      - unsubscribe
+      - remove
+      - delete
+      - drop
+    reply: "Booking cancelled."
+
+  - name: book_class
+    keywords:
+      - book
+      - booking
+      - reserve
+      - reservation
+      - sign up
+      - join
+      - register
+      - registration
+      - slot
+      - spot
+      - appointment
+      - appointment
+      - session
+      - yes
+    reply: "Let's book a class."
+
+  - name: help
+    keywords:
+      - help
+      - aid
+      - assist
+      - assistance
+      - support
+      - info
+      - information
+      - options
+      - menu
+      - guide
+      - what can you do
+      - capabilities
+    reply: "Here is what I can do..."
